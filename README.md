@@ -1,0 +1,1 @@
+A twitter clone app build with nextJS and Tailwind CSS for the frontend, and Sanity CMS for data storage and next-auth for user authentication for the backend. The app use server side rendering to fetch tweets.
